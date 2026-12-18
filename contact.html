@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact the Northstar sample studio.">
+  <title>Northstar — Contact</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span> northstar<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a aria-current="page" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="inner-page">
+    <section class="page-heading contact-heading">
+      <p class="eyebrow">START A CONVERSATION</p>
+      <h1>Have an idea?<br><span>Let’s make it real.</span></h1>
+      <p class="hero-text">This demo form validates in your browser. Connect it to a form service or backend to receive real messages.</p>
+    </section>
+    <section class="contact-layout">
+      <form class="contact-form" id="contact-form">
+        <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="e.g. Karthik" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="5" placeholder="Tell us a little about your idea..." required></textarea>
+        <button class="button button-primary" type="submit">Prepare message <span>→</span></button>
+        <p class="form-note" id="form-status" role="status">No message is sent or stored by this demo.</p>
+      </form>
+      <aside class="contact-aside">
+        <p class="eyebrow">OTHER WAYS TO CONNECT</p>
+        <h2>Keep in touch.</h2>
+        <p>Replace these sample details with your own contact information.</p>
+        <a class="contact-detail" href="mailto:hello@example.com">hello@example.com</a>
+        <div class="contact-detail">Chennai, Tamil Nadu, India</div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> Northstar Studio</span><span>Made for the open web.</span></footer>
+</body>
+</html>
