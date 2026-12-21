@@ -76,6 +76,10 @@
         <button class="button button-primary" onclick="testSDKMethod('SyncBannerDetails')">
           SyncBannerDetails
         </button>
+
+        <button class="button button-primary" onclick="userLocationUpdate()">
+          locationUpdate
+        </button>
       </div>
     
       <p id="sdkTestStatus" aria-live="polite"></p>
@@ -123,6 +127,22 @@
     });
     console.log("CaptureDropOff response:", res);
   }
+  function userLocationUpdate(latitude = "13.0827", longitude = "80.2707") {
+  if (!window.ReWebSDK || typeof window.ReWebSDK.userLocation !== "function") {
+    console.warn("ReWebSDK.userLocation is not available.");
+    return;
+  }
+
+  try {
+    window.ReWebSDK.userLocation({
+      latitude,
+      longitude
+    });
+    console.log("UserLocationUpdate triggered:", { latitude, longitude });
+  } catch (err) {
+    console.error("UserLocationUpdate error:", err);
+  }
+}
   </script>
 </body>
 </html>
