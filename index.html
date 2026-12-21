@@ -56,6 +56,30 @@
       <article class="feature-card"><span class="feature-number">02</span><h3>Responsive by design</h3><p>Layouts adapt to phones, tablets, and desktop screens.</p></article>
       <article class="feature-card"><span class="feature-number">03</span><h3>Ready to publish</h3><p>Push these files to a GitHub repository and enable GitHub Pages.</p></article>
     </section>
+
+    <section class="sdk-testing section">
+      <p class="eyebrow">SDK INTEGRATION</p>
+      <h2>SDK API Testing</h2>
+      <p class="intro-copy">
+        Test individual SDK API methods using the buttons below.
+      </p>
+    
+      <div class="sdk-test-buttons">
+        <button class="button button-primary" onclick="testSDKMethod('CaptureDropOff')">
+          CaptureDropOff
+        </button>
+    
+        <button class="button button-primary" onclick="testSDKMethod('CustomEvents')">
+          CustomEvents
+        </button>
+    
+        <button class="button button-primary" onclick="testSDKMethod('SyncBannerDetails')">
+          SyncBannerDetails
+        </button>
+      </div>
+    
+      <p id="sdkTestStatus" aria-live="polite"></p>
+  </section>
   </main>
 
   <footer class="site-footer"><span>© <span data-year></span> Northstar Studio</span><span>Made for the open web.</span></footer>
