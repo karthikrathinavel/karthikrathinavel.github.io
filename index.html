@@ -112,7 +112,7 @@
       window.ReWebSDK.userRegister(userDetails);
       console.log("SDK Registration clicked");
   }
-  function captureDropOff() {
+  async function captureDropOff() {
     const res = await window.ReWebSDK.setDropOff({
           pathKey: window.location.href,
           data: {
