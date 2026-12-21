@@ -650,3 +650,41 @@ main {
     flex-wrap: wrap;
   }
 }
+
+/* SDK API Testing Section */
+.sdk-testing {
+  border-top: 1px solid var(--line);
+}
+
+.sdk-testing h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -.06em;
+  margin: 0 0 15px;
+}
+
+.sdk-test-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.sdk-test-buttons button {
+  min-width: 180px;
+}
+
+#sdkTestStatus {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 700px) {
+  .sdk-test-buttons {
+    flex-direction: column;
+  }
+
+  .sdk-test-buttons button {
+    width: 100%;
+  }
+}
